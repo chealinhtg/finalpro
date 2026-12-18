@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Cambodia | TravelMate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/explore.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <strong>TravelMate Cambodia</strong>
+                <span>Discover Cambodia, Your Way</span>
+            </a>
+
+            <button class="menu-btn" type="button" aria-label="Open menu" onclick="toggleMenu()">&#9776;</button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explore.html">Explore Cambodia</a></li>
+                <li><a href="quiz.html">Find My Destination</a></li>
+                <li><a href="wishlist.html">My Wishlist(<span id="wish-count">0</span>)</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <p class="eyebrow">Places worth the journey</p>
+                <h1>Explore Cambodia</h1>
+                <!-- <p class="hero-sub">
+                    From temple-lined forests to quiet tropical islands,
+                    find a place that moves at your pace.
+                </p> -->
+            </div>
+            <div class="search-wrap">
+                <div class="search-box">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6b7a73" stroke-width="2" stroke-linecap="round">
+                        <circle cx="11" cy="11" r="7"/>
+                        <path d="m21 21-4.3-4.3"/>
+                    </svg>
+                    <input
+                        type="text"
+                        placeholder="Search destinations or provinces"
+                        aria-label="Search destinations or provinces"
+                    >
+                </div>
+            </div>
+        </section>
+        <section class="container destination-section">
+            <div class="filters">
+                <button class="chip active">All</button>
+                <button class="chip">Nature</button>
+                <button class="chip">Beaches</button>
+                <button class="chip">History &amp; Culture</button>
+                <button class="chip">Adventure</button>
+            </div>
+            <h2 class="count">
+                <span>12 destinations</span>
+                <small>Thoughtfully selected for your Cambodian journey</small>
+            </h2>
+            <div class="grid">
+                <article class="card">
+                    <div class="card-img img-angkor">
+                        <button class="heart" aria-label="Save to wishlist">
+                            ♡
+                        </button>
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">HISTORY &amp; CULTURE</span>
+                        <h3>Angkor Wat</h3>
+                        <p class="place">
+                            <span>📍</span> Siem Reap
+                        </p>
+                        <p class="desc">
+                            Walk through the world's largest temple complex
+                            and watch sunrise over its iconic towers.
+                        </p>
+                        <a href="../destinations-detail/Angkor Wat/index.html" class="details">View details →</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-img img-palace">
+                        <button class="heart" aria-label="Save to wishlist">
+                            ♡
+                        </button>
+                        
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">HISTORY &amp; CULTURE</span>
+                        <h3>Royal Palace</h3>
+                        <p class="place">
+                            <span>📍</span> Phnom Penh
+                        </p>
+                        <p class="desc">
+                            Discover Khmer architecture, peaceful courtyards,
+                            and the brilliant Silver Pagoda.
+                        </p>
+                        <a href="../destinations-detail/Royal Palace/index.html" class="details">
+                            View details <span>→</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-img img-rong">
+                        <button class="heart" aria-label="Save to wishlist">
+                            ♡
+                        </button>
+                        
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">BEACHES</span>
+                        <h3>Koh Rong</h3>
+                        <p class="place">
+                            <span>📍</span> Preah Sihanouk
+                        </p>
+                        <p class="desc">
+                            Unwind on powder-white beaches beside warm,
+                            crystal-clear tropical water.
+                        </p>
+                        <a href="../destinations-detail/Koh Rong/index.html" class="details">
+                            View details <span>→</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-img img-kampot">
+                        <button class="heart" aria-label="Save to wishlist">
+                            ♡
+                        </button>
+                        
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">NATURE</span>
+                        <h3>Kampot River</h3>
+                        <p class="place">
+                            <span>📍</span> Kampot
+                        </p>
+                        <p class="desc">
+                            Kayak through mangroves and enjoy slow sunsets
+                            along this charming riverside town.
+                        </p>
+                        <a href="../destinations-detail/Kampot River/index.html" class="details">
+                            View details <span>→</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-img img-bokor">
+                        <button class="heart" aria-label="Save to wishlist">
+                            ♡
+                        </button>
+                        
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">ADVENTURE</span>
+                        <h3>Bokor Mountain</h3>
+                        <p class="place">
+                            <span>📍</span> Kampot
+                        </p>
+                        <p class="desc">
+                            Climb into cool cloud forests for panoramic
+                            coast views and atmospheric ruins.
+                        </p>
+                        <a href="../destinations-detail/Bokor Mountain/index.html" class="details">
+                            View details <span>→</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-img img-bousra">
+                        <button class="heart" aria-label="Save to wishlist">
+                            ♡
+                        </button>
+                        
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">NATURE</span>
+                        <h3>Bou Sra Waterfall</h3>
+                        <p class="place">
+                            <span>📍</span> Mondulkiri
+                        </p>
+                        <p class="desc">
+                            Feel the spray of a powerful two-tier waterfall
+                            surrounded by highland forest.
+                        </p>
+                        <a href="../destinations-detail/Bou Sra Waterfall/index.html" class="details">
+                            View details <span>→</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-img img-taprohm">
+                        <button class="heart" aria-label="Save to wishlist">♡</button>
+                       
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">HISTORY &amp; CULTURE</span>
+                        <h3>Ta Prohm</h3>
+                        <p class="place">📍 Siem Reap</p>
+                        <p class="desc">Wander through the famous jungle temple where giant tree roots wrap around ancient stone walls.</p>
+                        <a href="../destinations-detail/Ta Prohm/index.html" class="details">View details →</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-img img-tonlesap">
+                        <button class="heart" aria-label="Save to wishlist">♡</button>
+                        
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">NATURE</span>
+                        <h3>Tonle Sap Lake</h3>
+                        <p class="place">📍 Siem Reap</p>
+                        <p class="desc">Glide past floating villages and flooded forests on Southeast Asia's largest freshwater lake.</p>
+                        <a href="../destinations-detail/Tonle Sap Lake/index.html" class="details">View details →</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-img img-otres">
+                        <button class="heart" aria-label="Save to wishlist">♡</button>
+                        
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">BEACHES</span>
+                        <h3>Otres Beach</h3>
+                        <p class="place">📍 Preah Sihanouk</p>
+                        <p class="desc">Relax on a long, quiet stretch of sand with beach cafes and calm evening sunsets.</p>
+                        <a href="../destinations-detail/Otres Beach/index.html" class="details">View details →</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-img img-cardamom">
+                        <button class="heart" aria-label="Save to wishlist">♡</button>
+                       
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">ADVENTURE</span>
+                        <h3>Cardamom Mountains</h3>
+                        <p class="place">📍 Koh Kong</p>
+                        <p class="desc">Trek through untouched rainforest, cross rivers, and spot rare wildlife on guided jungle trails.</p>
+                        <a href="../destinations-detail/Cardamom Mountains/index.html" class="details">View details →</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-img img-yeaklaom">
+                        <button class="heart" aria-label="Save to wishlist">♡</button>
+                       
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">NATURE</span>
+                        <h3>Yeak Laom Lake</h3>
+                        <p class="place">📍 Ratanakiri</p>
+                        <p class="desc">Swim in a perfectly round volcanic crater lake with clear water inside a quiet forest.</p>
+                        <a href="../destinations-detail/Yeak Laom Lake/index.html" class="details">View details →</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-img img-samloem">
+                        <button class="heart" aria-label="Save to wishlist">♡</button>
+                       
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">BEACHES</span>
+                        <h3>Koh Rong Samloem</h3>
+                        <p class="place">📍 Preah Sihanouk</p>
+                        <p class="desc">Escape to a peaceful island of white sand, turquoise bays, and glowing night plankton.</p>
+                        <a href="../destinations-detail/Koh Rong Samloem/index.html" class="details">View details →</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>TravelMate Cambodia</h3>
+                <p>Discover Cambodia, Your Way.</p>
+            </div>
+            
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href=index.html>Home</a></li>
+                    <li><a href="explore.html">Explore Cambodia</a></li>
+                    <li><a href="quiz.html">Find My Destinations</a></li>
+                    <li><a href="wishlist.html">My Wishlist</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+
+
+            <div>
+                <h4>Contact</h4>
+                <p>Email: hello@travelmate.com</p>
+                <p>Phone: +855 12 345 678</p>
+                <p>Phnom Penh, Cambodia</p>
+            </div>
+
+            <div>
+                <h4>Follow Us</h4>
+                <a href="https://facebook.com">Facebook</a>
+                <a href="https://instagram.com">Instagram</a>
+                <a href="https://telegram.com">Telegram</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 TravelMate Cambodia. Fundamental Web Design Project.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script src="search.js"></script>
+</body>
+</html>

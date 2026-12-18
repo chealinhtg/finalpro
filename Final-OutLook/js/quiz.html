@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="data.js" defer></script>
+    <script src="quiz.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"  href="../css/global.css">
+    <link rel="stylesheet" href="../css/quiz.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Find My Destination | TravelMate Cambodia</title>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="../js/index.html" class="logo">
+                <strong>TravelMate Cambodia</strong>
+                <span>Discover Cambodia, Your Way</span>
+            </a>
+
+           <button class="menu-btn" onclick="toggleMenu()">&#9776;</button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="../js/index.html">Home</a></li>
+                <li><a href="../js/explore.html">Explore Cambodia</a></li>
+                <li><a href="../js/quiz.html" class="active">Find My Destination</a></li>
+                <li><a href="../js/wishlist.html">My Wishlist(<span id="wish-count">0</span>)</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </div>
+    </header>
+    <div class="question">
+        <h2>1. What type of destination do you prefer?</h2>
+
+        <input type="checkbox" id="urban">
+        <label for="urban" class="option-box">Urban</label>
+
+        <input type="checkbox" id="rural">
+        <label for="rural" class="option-box">Rural</label>
+    </div>
+
+    <div class="question">
+        <h2>2. Which atmosphere interests you?</h2>
+
+        <input type="checkbox" id="historical">
+        <label for="historical" class="option-box">Historical</label>
+
+        <input type="checkbox" id="modern">
+        <label for="modern" class="option-box">Modern</label>
+    </div>
+
+    <div class="question">
+        <h2>3. Which scenery do you prefer?</h2>
+        
+        <input type="checkbox" id="sea">
+        <label for="sea" class="option-box">Sea</label>
+
+        <input type="checkbox" id="mountain">
+        <label for="mountain" class="option-box">Mountain</label>
+
+        <input type="checkbox" id="city">
+        <label for="city" class="option-box">City</label>
+    </div>
+    <div class="question">
+        <h2>4. What is your budget?</h2>
+
+        <input type="checkbox" id="low-budget">
+        <label for="low-budget" class="option-box">Low Budget</label>
+
+        <input type="checkbox" id="medium-budget">
+        <label for="medium-budget" class="option-box">Medium Budget</label>
+
+        <input type="checkbox" id="high-budget">
+        <label for="high-budget" class="option-box">High Budget</label>
+    </div>
+
+    <div class="question">
+        <h2>5. How many days will you travel?</h2>
+
+        <input type="checkbox" id="short-trip">
+        <label for="short-trip" class="option-box">1-2 Days</label>
+
+        <input type="checkbox" id="medium-trip">
+        <label for="medium-trip" class="option-box">3-5 Days</label>
+
+        <input type="checkbox" id="long-trip">
+        <label for="long-trip" class="option-box">More than 5 Days</label>
+    </div>
+    <button type="button" id="find-destination" class="find-button">
+        Find My Destination
+    </button>
+    <section id="recommendations" class="recommendations" hidden></section>
+       
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>TravelMate Cambodia</h3>
+                <p>Discover Cambodia, Your Way.</p>
+            </div>
+            
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href=index.html>Home</a></li>
+                    <li><a href="explore.htmlm">Explore Cambodia</a></li>
+                    <li><a href="quiz.html">Find My Destinations</a></li>
+                    <li><a href="wishlist.html">My Wishlist</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>Email: hello@travelmate.com</p>
+                <p>Phone: +855 12 345 678</p>
+                <p>Phnom Penh, Cambodia</p>
+            </div>
+
+            <div>
+                <h4>Follow Us</h4>
+                <a href="https://facebook.com">Facebook</a>
+                <a href="https://instagram.com">Instagram</a>
+                <a href="https://telegram.com">Telegram</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 TravelMate Cambodia. Fundamental Web Design Project.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>

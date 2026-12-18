@@ -1,0 +1,6 @@
+/* Heart icon in the empty message */
+.empty-icon {
+  font-size: 2.5rem;
+  color: var(--orange);
+  margin-bottom: 10px;
+}

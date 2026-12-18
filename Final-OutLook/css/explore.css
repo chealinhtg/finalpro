@@ -1,0 +1,312 @@
+/* Explore Cambodia page: only this page's own styles.
+   The navbar, footer, colors and hamburger menu are in the global ../style.css */
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+.container {
+    width: 100%;
+    max-width: 1580px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+
+.hero {
+    color: #123524;
+    padding: 115px 20px 65px;
+    text-align: center;
+    background: #f5f3ec;
+    border-bottom: 1px solid #e3e5e1;
+    position: relative;
+}
+
+.eyebrow {
+    display: inline-block;
+    padding-top: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #e8834a;
+    border-top: 1px solid #e8834a;
+}
+
+.hero h1 {
+    font-family: "DM Serif Display", Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(50px, 6vw, 100px);
+    line-height: 1.1;
+    margin: 22px 0 15px;
+}
+
+.hero-sub {
+    font-size: 20px;
+    color: #4d5f56;
+}
+
+.search-wrap {
+    position: relative;
+    z-index: 2;
+}
+
+.search-box {
+    width: calc(100% - 40px);
+    max-width: 945px;
+    height: 92px;
+    margin: -38px auto 0;
+    padding: 0 35px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(18, 53, 36, 0.1);
+}
+
+.search-box input {
+    padding: 0;
+    border-radius: 0;
+    flex: 1;
+    border: 0;
+    outline: 0;
+    font: 400 18px "Manrope", sans-serif;
+    color: #123524;
+    background: transparent;
+}
+
+.search-box input::placeholder {
+    color: #858b88;
+}
+
+.destination-section {
+    flex: 1;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 80px 0 0;
+}
+
+.chip {
+    padding: 14px 30px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #4d5f56;
+    background: #ffffff;
+    border: 1px solid #cfd5d1;
+    border-radius: 999px;
+    transition: 0.2s;
+}
+
+.chip:hover {
+    background: #f1f3ee;
+}
+
+.chip.active {
+    background: #123524;
+    border-color: #123524;
+    color: #ffffff;
+}
+
+.count {
+    display: flex;
+    align-items: baseline;
+    gap: 20px;
+    margin: 76px 0 48px;
+    font-weight: 400;
+}
+
+.count span {
+    font-family: "DM Serif Display", Georgia, serif;
+    font-size: 30px;
+}
+
+.count small {
+    font-size: 15px;
+    color: #6b7a73;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    padding-bottom: 100px;
+}
+
+.card-img {
+    height: 230px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #dfe5e0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img-angkor {
+    background-image: url("images/angkor-wat.jpg");
+}
+
+.img-palace {
+    background-image: url("images/royal-palace.jpg");
+}
+
+.img-rong {
+    background-image: url("images/koh-rong.jpg");
+}
+
+.img-kampot {
+    background-image: url("images/kampot-river.jpg");
+}
+
+.img-bokor {
+    background-image: url("images/bokor-mountain.jpg");
+}
+
+.img-bousra {
+    background-image: url("images/bou-sra-waterfall.jpg");
+}
+
+
+.card-body {
+    display: block;
+    padding: 22px;
+}
+
+.tag {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #e8834a;
+}
+
+.card h3 {
+    font-family: "DM Serif Display", Georgia, serif;
+    font-weight: 400;
+    font-size: 27px;
+    line-height: 1.2;
+    margin: 10px 0 8px;
+}
+
+.card .place {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 14px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #3d7358;
+}
+
+.card .desc {
+    margin-bottom: 20px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #6b7a73;
+}
+
+.details {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #123524;
+}
+
+.details:hover {
+    color: #e8834a;
+}
+
+@media (max-width: 1100px) {
+  .container {
+          padding: 0 25px;
+      }
+
+  .grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+}
+
+@media (max-width: 680px) {
+  .hero {
+          padding: 65px 20px 65px;
+      }
+
+  .hero h1 {
+          font-size: 46px;
+      }
+
+  .hero-sub {
+          font-size: 13px;
+      }
+
+  .search-box {
+      flex-direction: row;
+          height: 65px;
+          padding: 0 18px;
+      }
+
+  .search-box input {
+          font-size: 13px;
+      }
+
+  .filters {
+          margin-top: 55px;
+      }
+
+  .chip {
+          padding: 10px 18px;
+          font-size: 12px;
+      }
+
+  .count {
+          flex-direction: column;
+          gap: 4px;
+          margin: 45px 0 30px;
+      }
+
+  .count span {
+          font-size: 25px;
+      }
+
+  .grid {
+          grid-template-columns: 1fr;
+          gap: 20px;
+      }
+
+  .card-img {
+          height: 220px;
+      }
+}
+
+.img-angkor { background-image: url(https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/1280px-Angkor_Wat.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail); }
+
+.img-palace { background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDziPoISUEytGLSTDelKr5EWm8-XP50NA5bqVpromsSC61d-i1MW_F4to&s=10); }
+
+.img-rong { background-image: url(https://d122axpxm39woi.cloudfront.net/images/destinations/origin/684161671e05d.jpg); }
+
+.img-kampot { background-image: url(https://i0.wp.com/www.freetworoam.com/wp-content/uploads/2019/01/PC250464.jpg?ssl=1); }
+
+.img-bokor { background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8SPJfS3VCsR7KxjceZr1x2yWuR-XOmZIKRtTNs7l3DaljqcPIcMVypJQ_&s=10); }
+
+.img-bousra { background-image: url(https://www.jayakiri.com/uploads/images/GalleryThumbs/862-9.jpg); }
+
+.img-taprohm { background-image: url(https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cwidth=400%2Cheight=265%2Cdpr=2/tour_img/c19654063f6a22afe17bc8bfd768bf0e9583658af8cdf34d07af08e67ad938db.jpg); }
+
+.img-tonlesap { background-image: url(https://cdn.sanity.io/images/nxpteyfv/goguides/b8b1f799bc6c34bb2985a0c651589b30ef1b87b5-1600x1066.jpg); }
+
+.img-otres { background-image: url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/59/77/a6/caption.jpg?w=800&h=800&s=1); }
+
+.img-cardamom { background-image: url(https://ak-d.tripcdn.com/images/1mi6w224x99i33q9e6BE4_Q90.jpg?proc=source/trip); }
+
+.img-yeaklaom { background-image: url(https://www.siemreaptaxidrivertours.com/wp-content/uploads/2024/02/boeung-yak-loum.jpg); }
+
+.img-samloem { background-image: url(https://visitcambodia.b-cdn.net/city/koh-rong-sanloem-hero.jpg); }
